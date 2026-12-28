@@ -1,0 +1,83 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-28 17:23:24,214 [    INFO] Validating 51 files
+2026-12-28 17:23:36,967 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:37,211 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:37,309 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:37,485 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:37,552 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:37,623 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:38,083 [    INFO] [1/51] sub-mouse-1/sub-mouse-1_ses-20230114T145809.nwb: OK
+2026-12-28 17:23:38,268 [    INFO] [2/51] sub-mouse-1/sub-mouse-1_ses-20230114T152313_image.nwb: 4 issues
+2026-12-28 17:23:38,264 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:38,281 [    INFO] [3/51] sub-mouse-1/sub-mouse-1_ses-20230114T151225_image.nwb: 4 issues
+2026-12-28 17:23:38,300 [    INFO] [4/51] sub-mouse-1/sub-mouse-1_ses-20230114T161332.nwb: OK
+2026-12-28 17:23:38,348 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:23:38,640 [    INFO] [5/51] sub-mouse-1/sub-mouse-1_ses-20230114T141752_image.nwb: 4 issues
+2026-12-28 17:23:38,769 [    INFO] [6/51] sub-mouse-1/sub-mouse-1_ses-20230114T161058_image.nwb: 4 issues
+2026-12-28 17:23:39,382 [    INFO] [7/51] sub-mouse-1/sub-mouse-1_ses-20230114T150650_image.nwb: 4 issues
+2026-12-28 17:23:39,690 [    INFO] [8/51] sub-mouse-1/sub-mouse-1_ses-20230114T145930_image.nwb: 4 issues
+2026-12-28 17:23:40,746 [    INFO] [9/51] sub-mouse-1/sub-mouse-1_ses-20230114T142120.nwb: OK
+2026-12-28 17:23:40,927 [    INFO] [10/51] sub-mouse-1/sub-mouse-1_ses-20230114T135024.nwb: OK
+2026-12-28 17:23:41,007 [    INFO] [11/51] sub-mouse-1/sub-mouse-1_ses-20230114T141433.nwb: OK
+2026-12-28 17:23:41,414 [    INFO] [12/51] sub-mouse-1/sub-mouse-1_ses-20230114T152626.nwb: OK
+2026-12-28 17:23:42,063 [    INFO] [13/51] sub-mouse-1/sub-mouse-1_ses-20230114T140327_image.nwb: 4 issues
+2026-12-28 17:23:42,628 [    INFO] [14/51] sub-mouse-1/sub-mouse-1_ses-20230114T140406_image.nwb: 4 issues
+2026-12-28 17:23:42,667 [    INFO] [15/51] sub-mouse-1/sub-mouse-1_ses-20230114T145951_image.nwb: 4 issues
+2026-12-28 17:23:43,355 [    INFO] [16/51] sub-mouse-1/sub-mouse-1_ses-20230114T161034_image.nwb: 4 issues
+2026-12-28 17:23:43,444 [    INFO] [17/51] sub-mouse-1/sub-mouse-1_ses-20230114T155657.nwb: OK
+2026-12-28 17:23:44,241 [    INFO] [18/51] sub-mouse-1/sub-mouse-1_ses-20230114T143951_image.nwb: 4 issues
+2026-12-28 17:23:44,462 [    INFO] [19/51] sub-mouse-1/sub-mouse-1_ses-20230114T152944_image.nwb: 4 issues
+2026-12-28 17:23:45,042 [    INFO] [20/51] sub-mouse-1/sub-mouse-1_ses-20230114T143414_image.nwb: 4 issues
+2026-12-28 17:23:45,615 [    INFO] [21/51] sub-mouse-1/sub-mouse-1_ses-20230114T143250.nwb: OK
+2026-12-28 17:23:45,780 [    INFO] [22/51] sub-mouse-1/sub-mouse-1_ses-20230114T154804_image.nwb: 4 issues
+2026-12-28 17:23:46,135 [    INFO] [23/51] sub-mouse-1/sub-mouse-1_ses-20230114T143806.nwb: OK
+2026-12-28 17:23:46,372 [    INFO] [24/51] sub-mouse-1/sub-mouse-1_ses-20230114T152339_image.nwb: 4 issues
+2026-12-28 17:23:47,048 [    INFO] [25/51] sub-mouse-1/sub-mouse-1_ses-20230114T152138.nwb: OK
+2026-12-28 17:23:47,074 [    INFO] [26/51] sub-mouse-1/sub-mouse-1_ses-20230114T160537_image.nwb: 4 issues
+2026-12-28 17:23:47,507 [    INFO] [27/51] sub-mouse-1/sub-mouse-1_ses-20230114T144916.nwb: OK
+2026-12-28 17:23:48,193 [    INFO] [28/51] sub-mouse-1/sub-mouse-1_ses-20230114T135541_image.nwb: 4 issues
+2026-12-28 17:23:48,975 [    INFO] [29/51] sub-mouse-1/sub-mouse-1_ses-20230114T160614_image.nwb: 4 issues
+2026-12-28 17:23:49,460 [    INFO] [30/51] sub-mouse-1/sub-mouse-1_ses-20230114T161502_image.nwb: 4 issues
+2026-12-28 17:23:49,686 [    INFO] [31/51] sub-mouse-1/sub-mouse-1_ses-20230114T160833.nwb: OK
+2026-12-28 17:23:49,821 [    INFO] [32/51] sub-mouse-1/sub-mouse-1_ses-20230114T155836_image.nwb: 4 issues
+2026-12-28 17:23:50,153 [    INFO] [33/51] sub-mouse-1/sub-mouse-1_ses-20230114T142345_image.nwb: 4 issues
+2026-12-28 17:23:50,725 [    INFO] [34/51] sub-mouse-1/sub-mouse-1_ses-20230114T143440_image.nwb: 4 issues
+2026-12-28 17:23:51,005 [    INFO] [35/51] sub-mouse-1/sub-mouse-1_ses-20230114T144020_image.nwb: 4 issues
+2026-12-28 17:23:51,713 [    INFO] [36/51] sub-mouse-1/sub-mouse-1_ses-20230114T160215_image.nwb: 4 issues
+2026-12-28 17:23:52,502 [    INFO] [37/51] sub-mouse-1/sub-mouse-1_ses-20230114T161538_image.nwb: 4 issues
+2026-12-28 17:23:52,941 [    INFO] [38/51] sub-mouse-1/sub-mouse-1_ses-20230114T150516.nwb: OK
+2026-12-28 17:23:53,277 [    INFO] [39/51] sub-mouse-1/sub-mouse-1_ses-20230114T141705_image.nwb: 4 issues
+2026-12-28 17:23:53,353 [    INFO] [40/51] sub-mouse-1/sub-mouse-1_ses-20230114T145111_image.nwb: 4 issues
+2026-12-28 17:23:53,489 [    INFO] [41/51] sub-mouse-1/sub-mouse-1_ses-20230114T151241_image.nwb: 4 issues
+2026-12-28 17:23:53,658 [    INFO] [42/51] sub-mouse-1/sub-mouse-1_ses-20230114T151004.nwb: OK
+2026-12-28 17:23:54,215 [    INFO] [43/51] sub-mouse-1/sub-mouse-1_ses-20230114T142310_image.nwb: 4 issues
+2026-12-28 17:23:55,338 [    INFO] [44/51] sub-mouse-1/sub-mouse-1_ses-20230114T150707_image.nwb: 4 issues
+2026-12-28 17:23:55,819 [    INFO] [45/51] sub-mouse-1/sub-mouse-1_ses-20230114T135507_image.nwb: 4 issues
+2026-12-28 17:23:55,988 [    INFO] [46/51] sub-mouse-1/sub-mouse-1_ses-20230114T155240.nwb: OK
+2026-12-28 17:23:56,113 [    INFO] [47/51] sub-mouse-1/sub-mouse-1_ses-20230114T160423.nwb: OK
+2026-12-28 17:23:56,408 [    INFO] [48/51] sub-mouse-1/sub-mouse-1_ses-20230114T145037_image.nwb: 4 issues
+2026-12-28 17:23:56,719 [    INFO] [49/51] sub-mouse-1/sub-mouse-1_ses-20230114T140630.nwb: OK
+2026-12-28 17:23:56,747 [    INFO] [50/51] sub-mouse-1/sub-mouse-1_ses-20230114T152914_image.nwb: 4 issues
+2026-12-28 17:23:56,891 [    INFO] [51/51] sub-mouse-1/sub-mouse-1_ses-20230114T154843_image.nwb: 4 issues
+2026-12-28 17:23:58,209 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 187
+By severity:
+  WARNING: 136
+  INFO: 51
+By validator:
+  nwbinspector: 136
+  dandi: 51
+By standard:
+  N/A: 136
+  DANDI-LAYOUT: 51
+2026-12-28 17:23:58,209 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.23.21Z-4455.log
+2026-12-28 17:23:58,991 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.23.58Z-17125.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
